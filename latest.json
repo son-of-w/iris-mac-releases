@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "build": 25,
-  "url": "https://github.com/son-of-w/iris-mac-releases/releases/download/mac-v0.5.2/Iris-0.5.2.zip",
-  "sha256": "8837b15ab59994862f08dbb9c4c70c07c11d03d742cb348e5ff56f0e2f284f6a",
-  "notes": "Iris now checks for updates at start and once a day, and tells you when a new version is ready. It installs only when you click Install, and your session keeps running. You can switch the check off in Settings › General. The app now includes the licences of the software it bundles."
+  "version": "0.5.3",
+  "build": 26,
+  "url": "https://github.com/son-of-w/iris-mac-releases/releases/download/mac-v0.5.3/Iris-0.5.3.zip",
+  "sha256": "4a77956d4d926355ddfca53e7ae3f5f6582dbc2bac89bc222d9f631e85a28aac",
+  "notes": "Setting up a new Mac: \"Allow Iris to send texts\" now brings up the macOS question, and Set up no longer waits for it. Every permission button says what it did. Full Disk Access is recognised on a Mac where Messages was never used. Clearer messages during setup and pairing."
 }
