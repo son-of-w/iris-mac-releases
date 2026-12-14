@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "build": 26,
-  "url": "https://github.com/son-of-w/iris-mac-releases/releases/download/mac-v0.5.3/Iris-0.5.3.zip",
-  "sha256": "4a77956d4d926355ddfca53e7ae3f5f6582dbc2bac89bc222d9f631e85a28aac",
-  "notes": "Setting up a new Mac: \"Allow Iris to send texts\" now brings up the macOS question, and Set up no longer waits for it. Every permission button says what it did. Full Disk Access is recognised on a Mac where Messages was never used. Clearer messages during setup and pairing."
+  "version": "0.5.4",
+  "build": 92,
+  "url": "https://github.com/son-of-w/iris-mac-releases/releases/download/mac-v0.5.4/Iris-0.5.4.zip",
+  "sha256": "f37abf75b4d39f196cb3109a50566f46d0328e20e39589d64b70eaaf12796baa",
+  "notes": "Your assistant can have its own iMessage account through the bridge; your Contacts decide who may text it; group chats; Iris can start a new group on your request (depends on Messages, not yet proven); pairing a bridge with a 60-minute code."
 }
